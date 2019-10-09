@@ -1,5 +1,5 @@
 Secret 만드는 방법
-
+`
 echo -n 'inina' > ./user.txt
 echo -n 'paswd' > ./pass.txt
 
@@ -20,3 +20,4 @@ metadata:
   selfLink: /api/v1/namespaces/default/secrets/test-secret
   uid: ea322537-9aef-4276-9ef5-9e0699ebe1c0
 type: Opaque
+`
